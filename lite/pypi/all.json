@@ -5,19 +5,19 @@
         {
           "comment_text": "",
           "digests": {
-            "md5": "b270b9aa148964d8608f73c83ed62918",
-            "sha256": "ab070678e7423f20017cb549a810c9a074c40948090c95f1c861666dd4bf52b7"
+            "md5": "a59ea289a86d91c714d8c8fb03dd6f0b",
+            "sha256": "8ded63fd911bd1e0550ad50fe4840d26b353e682ed06c0cfce06bd4f74c2b182"
           },
           "downloads": -1,
           "filename": "transports-0.12.4-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "has_sig": false,
-          "md5_digest": "b270b9aa148964d8608f73c83ed62918",
+          "md5_digest": "a59ea289a86d91c714d8c8fb03dd6f0b",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.10",
           "size": 2522233,
-          "upload_time": "2026-12-01T14:51:20.940161Z",
-          "upload_time_iso_8601": "2026-12-01T14:51:20.940161Z",
+          "upload_time": "2026-12-01T15:06:24.256994Z",
+          "upload_time_iso_8601": "2026-12-01T15:06:24.256994Z",
           "url": "./transports-0.12.4-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
