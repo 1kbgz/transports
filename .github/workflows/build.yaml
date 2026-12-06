@@ -54,14 +54,11 @@ jobs:
               cibuildwheel: "cp314"
               primary: false
             target: pyodide
-<<<<<<< before updating
-=======
             dist_path: dist/pyodide
 
 
     env:
       CIBW_BUILD: "${{ matrix.python.cibuildwheel }}-*"
->>>>>>> after updating
 
     steps:
       - name: Checkout
@@ -116,14 +113,14 @@ jobs:
         env:
           TRANSPORTS_BENCH: "50:5"
           TRANSPORTS_BENCH_UPDATES: "20"
-        if: matrix.name == 'ubuntu-latest'
+        if: matrix.platform.name == 'ubuntu-24.04' && matrix.python.primary
 
       - name: Upload benchmark results
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: benchmark-results
           path: .benchmarks/pytest-benchmark.json
-        if: matrix.name == 'ubuntu-latest'
+        if: matrix.platform.name == 'ubuntu-24.04' && matrix.python.primary
 
       - name: Build and test Pyodide wheel
         run: make test-pyodide test-pyodide-browser test-jupyterlite

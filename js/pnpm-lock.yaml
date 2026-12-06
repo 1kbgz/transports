@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       '@playwright/test':
-        specifier: ^1.63.0
+        specifier: ^1.65.1
         version: 1.65.1
       cpy:
         specifier: ^13.2.3
@@ -19,7 +19,7 @@ importers:
         version: 0.28.2
       http-server:
         specifier: ^14.1.1
-        version: 14.1.1(debug@4.4.3(supports-color@5.5.0))(supports-color@5.5.0)
+        version: 14.1.1(supports-color@5.5.0)
       lightningcss:
         specifier: ^1.33.0
         version: 1.33.0
@@ -33,7 +33,7 @@ importers:
         specifier: ^0.80.0
         version: 0.80.0
       oxlint:
-        specifier: ^1.85.0
+        specifier: ^1.95.0
         version: 1.95.0
       typescript:
         specifier: ^7.0.2
@@ -2126,9 +2126,7 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  follow-redirects@1.16.2(debug@4.4.3(supports-color@5.5.0)):
-    optionalDependencies:
-      debug: 4.4.3(supports-color@5.5.0)
+  follow-redirects@1.16.2: {}
 
   for-each@0.3.5:
     dependencies:
@@ -2234,22 +2232,22 @@ snapshots:
     dependencies:
       whatwg-encoding: 2.0.0
 
-  http-proxy@1.18.1(debug@4.4.3(supports-color@5.5.0)):
+  http-proxy@1.18.1:
     dependencies:
       eventemitter3: 4.0.7
-      follow-redirects: 1.16.2(debug@4.4.3(supports-color@5.5.0))
+      follow-redirects: 1.16.2
       requires-port: 1.0.0
     transitivePeerDependencies:
       - debug
 
-  http-server@14.1.1(debug@4.4.3(supports-color@5.5.0))(supports-color@5.5.0):
+  http-server@14.1.1(supports-color@5.5.0):
     dependencies:
       basic-auth: 2.0.1
       chalk: 4.1.2
       corser: 2.0.1
       he: 1.2.0
       html-encoding-sniffer: 3.0.0
-      http-proxy: 1.18.1(debug@4.4.3(supports-color@5.5.0))
+      http-proxy: 1.18.1
       mime: 1.6.0
       minimist: 1.2.8
       opener: 1.5.2
